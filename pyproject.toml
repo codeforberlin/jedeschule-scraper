@@ -15,5 +15,5 @@ dependencies = [
     "requests==2.34.2",
     "scrapy==2.20.0",
     "sqlalchemy==2.1.10",
-    "xmltodict==1.0.4",
+    "xmltodict==1.1.1",
 ]
